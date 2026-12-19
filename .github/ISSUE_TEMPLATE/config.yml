@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the skill specification
+    url: https://github.com/azrahudaya/skill-pi-informatika-gunadarma/blob/main/SKILL.md
+    about: Check the rules, references, and verification gates before opening an issue.

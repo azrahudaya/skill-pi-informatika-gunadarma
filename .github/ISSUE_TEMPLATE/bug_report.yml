@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a broken prompt, command, validator, or agent behavior.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove personal data, student identity, credentials, and copyrighted PDFs before posting.
+  - type: input
+    id: version
+    attributes:
+      label: Skill version
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Task or prompt
+      description: What did you ask the agent or run in the terminal?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Paste the relevant output or describe what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Agent, model, operating system, or linked files.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed personal data, credentials, and copyrighted PDFs.
+          required: true
+        - label: I ran `python3 scripts/validate.py` and the test suite.
+          required: false

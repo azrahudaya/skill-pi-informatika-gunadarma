@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a guideline rule, corpus pattern, diagram convention, or agent integration.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What task, guideline rule, or corpus gap is not covered?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed addition
+      description: Describe the rule, reference file, example, or test to add.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence type
+      options:
+        - Guideline page
+        - Empirical corpus
+        - Agent behavior test
+        - Documentation or metadata
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or examples
+      description: Link official pages or describe anonymized examples. Do not paste copyrighted PDFs or student data.

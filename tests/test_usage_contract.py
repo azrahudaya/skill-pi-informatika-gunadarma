@@ -60,6 +60,24 @@ class UsageContractTest(unittest.TestCase):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, example)
 
+    def test_repository_has_official_project_files(self) -> None:
+        for relative in (
+            "LICENSE",
+            "CITATION.cff",
+            "CHANGELOG.md",
+            "CONTRIBUTING.md",
+            ".github/PULL_REQUEST_TEMPLATE.md",
+            ".github/ISSUE_TEMPLATE/bug_report.yml",
+            ".github/ISSUE_TEMPLATE/feature_request.yml",
+            "assets/logo-gunadarma.png",
+        ):
+            with self.subTest(relative=relative):
+                self.assertTrue((ROOT / relative).is_file())
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for link in ("CHANGELOG.md", "CONTRIBUTING.md", "CITATION.cff", "LICENSE"):
+            with self.subTest(link=link):
+                self.assertIn(link, readme)
+
     def test_reuse_status_is_explicit_without_granting_new_rights(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("No reuse license has been granted", readme)

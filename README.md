@@ -6,10 +6,13 @@
 </div>
 
 <div align="center">
+  <img alt="CI" src="https://github.com/azrahudaya/skill-pi-informatika-gunadarma/actions/workflows/validate.yml/badge.svg">
+  <img alt="Version 1.1.0" src="https://img.shields.io/badge/Version-1.1.0-6B7280?style=flat-square">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Guidelines 2025" src="https://img.shields.io/badge/Guidelines-2025-1F6FEB?style=flat-square&logo=googledocs&logoColor=white">
   <img alt="Corpus 1,077 PI" src="https://img.shields.io/badge/Corpus-1%2C077%20PI-2EA44F?style=flat-square">
   <img alt="License Proprietary" src="https://img.shields.io/badge/License-Proprietary-orange?style=flat-square">
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/azrahudaya/skill-pi-informatika-gunadarma?style=flat-square">
 </div>
 
 ## Works with
@@ -82,6 +85,8 @@ For Cursor, Windsurf, or GitHub Copilot, copy `SKILL.md` and `references/` into 
 | [`references/penelitian-terdahulu.md`](references/penelitian-terdahulu.md) | Prior-research comparison and gap synthesis |
 
 Additional references cover audit flow, full draft generation, the 2025 guideline conflicts, page coverage, appendices, administration, and defense revision.
+
+Project files: [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CITATION.cff](CITATION.cff), [LICENSE](LICENSE).
 
 ## Check the package
 
