@@ -1,7 +1,7 @@
 ---
 name: pedoman-pi-informatika-gunadarma-2025
 description: Use when writing or auditing Gunadarma Informatika PI.
-version: 1.0.0
+version: 1.1.0
 author: Azra Hudaya, Hermes Agent
 license: Proprietary
 platforms: [linux, macos, windows]
@@ -14,6 +14,8 @@ metadata:
 
 Acuan utama: Buku Pedoman Penulisan Ilmiah 2025, Program Studi Informatika, Fakultas Teknologi Industri, Universitas Gunadarma, PDF 36 halaman. Rujukan ditulis `PDF n / cetak m`; halaman PDF 1 adalah sampul tanpa teks, halaman PDF 2 sampai 36 berangka cetak 1 sampai 35. Gunakan pedoman asli yang diberikan pengguna untuk memeriksa ulang kutipan dan aturan bila ada edisi lebih baru. Referensi tambahan `references/contoh-dan-lampiran.md` menginventarisasi seluruh 14 tema contoh dan 10 lampiran. `references/cakupan-halaman.md` memetakan seluruh 36 halaman sumber ke bagian skill ini. `references/konflik-visual-lampiran.md` merinci contoh tata letak dan ketidaksesuaian ukuran yang tidak terlihat dari ekstraksi teks. Untuk redaksi, tampilan, logo dan detail yang perlu dibaca persis, buka PDF pedoman asli. Salinan/transkripsi lengkap PDF tidak disertakan dalam distribusi publik skill ini.
 
+Versi 1.1 menambahkan profil empiris dari 1.077 PI Informatika terindeks 2025-2026 GDLib: 148 karya inti diunduh, 64 teks penuh Bab I-IV dianalisis, dan 567 caption diagram UML dari 56 karya serta 72 halaman diagram diperiksa visual. Angka korpus dipakai sebagai default menulis, bukan pengganti pedoman. Rincian ada di `references/empirical-corpus-profile.md`, `references/writing-style-patterns.md`, `references/uml-and-diagram-conventions.md`, dan `references/agent-playbook.md`.
+
 ## Kapan dipakai
 
 - Memilih topik, membuat atau mengaudit PI Informatika Gunadarma berdasarkan pedoman 2025.
@@ -21,11 +23,29 @@ Acuan utama: Buku Pedoman Penulisan Ilmiah 2025, Program Studi Informatika, Faku
 - Menjawab pertanyaan tentang format, isi, sitasi, bimbingan, revisi, hardcover, atau unggah perpustakaan.
 - Untuk revisi DOCX pascasidang, baca dokumen Word secara berurutan termasuk tabel; periksa format font, paragraf, header tabel, bidang halaman, lalu render ke PDF dan cek halaman yang berubah. Untuk pedoman berbentuk PDF, ekstrak teks per halaman dan periksa tampilan halaman penting. Skill ini tidak mewajibkan skill eksternal tertentu.
 
-Jangan terapkan otomatis ke skripsi S1, prodi lain, atau edisi pedoman lain. Jangan anggap contoh judul, angka halaman contoh, nama pejabat, dan teks contoh sebagai persyaratan universal. Bedakan `WAJIB`, `SARAN`, `CONTOH`, dan `AMBIGU`; apabila pembimbing atau administrasi memberi ketentuan terkini yang berbeda, minta bukti resmi, catat perbedaan, dan jangan diam-diam menimpa isi pedoman.
+Jangan terapkan otomatis ke skripsi S1, prodi lain, atau edisi pedoman lain. Jangan anggap contoh judul, angka halaman contoh, nama pejabat, dan teks contoh sebagai persyaratan universal. Bedakan `WAJIB` (pedoman eksplisit), `SARAN` (praktik baik), `POLA` (mayoritas korpus, bukan aturan), `CONTOH`, dan `AMBIGU`; apabila pembimbing atau administrasi memberi ketentuan terkini yang berbeda, minta bukti resmi, catat perbedaan, dan jangan diam-diam menimpa isi pedoman. Jangan pernah mengubah `POLA` menjadi `WAJIB`.
+
+## Default empiris (pakai saat pedoman diam atau membuat draf)
+
+Angka dari 148 karya inti dan 64 teks penuh; ini `POLA`, bukan `WAJIB`.
+
+| Butir | Default korpus |
+| --- | --- |
+| Panjang | Bab I median 1.226 kata; Bab II 3.732; Bab III 7.347; Bab IV 366; bagian pokok median 80 halaman |
+| Bab I | 5 subbagian; 1.1 median 5 paragraf dan 423 kata (minimal pedoman 3 alinea); 1.2 `Batasan Masalah` atau `Ruang Lingkup`; 1.4 `Metode Penelitian` |
+| Judul bab | `1. PENDAHULUAN` paling banyak (64%), lalu `BAB I` dan `BAB 1`; Bab II `TINJAUAN PUSTAKA` (69%) atau `LANDASAN TEORI`; Bab III `PEMBAHASAN` atau `PERANCANGAN DAN IMPLEMENTASI`; Bab IV `PENUTUP` |
+| Abstrak | Pedoman maksimum 200 kata per bahasa; korpus median 224 kata dan hanya 49% punya abstract Inggris; kata kunci lazim 4, alfabetis |
+| Referensi | Median 25 entri; 62% bergaya APA; DOI 29,6%; median tahun 2024; minimal pedoman 10 entri |
+| Gambar/tabel | Median 28 gambar dan 9 tabel; 82% di Bab III; 94,6% caption Title Case; 31,8% caption menulis `Gambar 3. 1` (salah) |
+| UML | 46% karya inti punya UML Bab III; web 73%, mobile 67%, ML 32%; Use Case per aktor, Activity 4-8 per sistem, Class dan ERD 1 per sistem |
+| Metode | Web: Waterfall/Prototype + black box + UAT; ML: CRISP-DM + accuracy/precision/recall/F1/confusion matrix; IoT: Prototype; game: black box + SUS |
+| Tipografi | Times New Roman 12 pt, spasi 1,5 (20,7 pt), margin kiri 4 cm dan kanan 3 cm; inden baris pertama 1,27 cm lazim di korpus tetapi bukan ketentuan pedoman |
+
+Cacat korpus yang paling sering: abstrak lebih dari 200 kata (70%), abstract Inggris tidak ada (51%), spasi nomor caption (32%), kata kunci di luar 3-5 (13,5%), DOI kurang (70% entri tanpa DOI), subbagian level 4 (17% karya), dan kata ganti `saya` di 28% teks penuh. Saat menulis, ikuti pedoman; saat mengaudit, tandai cacat ini.
 
 ## Alur kerja
 
-Untuk audit naskah, ikuti `references/alur-audit.md` dan laporkan batas berkas yang tersedia. Untuk membuat draf naskah lengkap, termasuk inden paragraf isi, bagian awal, Daftar Isi, dan placeholder kuning yang belum terisi, baca `references/draf-dokumen.md` sebelum membuat dokumen. Untuk visual berbasis data atau lampiran kode, baca `references/visual-dan-lampiran-kode.md`: gunakan grafik hanya ketika membantu pemeriksaan hasil, lalu cetak kode yang relevan secara lengkap dan verifikasi terhadap sumber serta hasil eksekusi. Inden 1,25 cm adalah pilihan draf pengguna, bukan angka yang ditetapkan pedoman.
+Untuk memilih bacaan sesuai tugas, baca `references/agent-playbook.md`. Untuk menulis dari nol, baca `references/writing-style-patterns.md` dan `references/empirical-corpus-profile.md` sesudah bagian pedoman yang relevan. Untuk diagram atau UML, baca `references/uml-and-diagram-conventions.md`. Untuk audit naskah, ikuti `references/alur-audit.md` dan laporkan batas berkas yang tersedia. Untuk membuat draf naskah lengkap, termasuk inden paragraf isi, bagian awal, Daftar Isi, dan placeholder kuning yang belum terisi, baca `references/draf-dokumen.md` sebelum membuat dokumen. Untuk visual berbasis data atau lampiran kode, baca `references/visual-dan-lampiran-kode.md`: gunakan grafik hanya ketika membantu pemeriksaan hasil, lalu cetak kode yang relevan secara lengkap dan verifikasi terhadap sumber serta hasil eksekusi. Inden 1,25 cm adalah pilihan draf pengguna, bukan angka yang ditetapkan pedoman.
 
 1. Temukan PDF pedoman dan dokumen PI versi terakhir. Pastikan dokumen benar-benar edisi Prodi Informatika 2025. Rujuk halaman PDF dan angka tercetak agar lokasi aturan bisa diverifikasi. Untuk audit format visual, baca `references/konflik-visual-lampiran.md` sebelum menilai contoh sebagai patokan.
 2. Tentukan jenis tugas: perencanaan topik, penulisan, audit, sidang, atau pengumpulan. Untuk audit, buat matriks `aturan | status | bukti lokasi dokumen | halaman pedoman | tindakan` dan periksa semua butir relevan di bawah. Jangan mengklaim kelulusan hanya dari pencarian kata; cek isi, tata letak, nomor halaman, dan berkas akhir.
@@ -64,7 +84,7 @@ Bagian 1:
 
 Bagian 2: jelaskan teori, definisi, dan konsep yang menunjang penelitian; hasil penelitian terdahulu dapat memperkuat uraian. Jika membahas alat bantu atau program, batasi pada perkembangan terkini, kelebihan, keuntungan, dan keterbatasan yang relevan; karakteristiknya harus berkaitan dengan pencapaian solusi dan tujuan penelitian, bukan uraian manual penggunaan. WAJIB memuat minimal dua artikel pendukung dari jurnal atau prosiding. Jangan gunakan Wikipedia, Blogspot, WordPress, atau sumber sejenis yang belum terjamin kebenarannya sebagai sumber tinjauan pustaka. Ikuti format rujukan Prodi Informatika [PDF 13 / cetak 12]. Untuk tugas perbandingan penelitian terdahulu atau *state of the art*, baca `references/penelitian-terdahulu.md`: contoh mahasiswa menaruh tabel dan sintesis gap, tetapi pedoman tidak mewajibkan tabel; isi sel hanya dari artikel yang telah diverifikasi.
 
-Bagian 3: uraikan tahapan kegiatan dan hasil yang menjawab tujuan pada subbagian 1.3; gunakan kalimat informasi, bukan perintah. Bentuk pembahasan bergantung pada jenis PI, bukan daftar semua tahap yang wajib dipaksakan pada tiap topik [PDF 14 / cetak 13]:
+Bagian 3: uraikan tahapan kegiatan dan hasil yang menjawab tujuan pada subbagian 1.3; gunakan kalimat informasi, bukan perintah. Bentuk pembahasan bergantung pada jenis PI, bukan daftar semua tahap yang wajib dipaksakan pada tiap topik [PDF 14 / cetak 13]. Urutan subbagian khas per tipe (web, ML, IoT, game, keamanan), default panjang, dan pola kalimat ada di `references/writing-style-patterns.md`:
 
 - Jika PI berupa desain, analisis, atau pengembangan aplikasi/sistem desktop, web, mobile, game, atau inovasi digital, uraikan langkah sesuai jenis kegiatan yang benar-benar dilakukan. Luaran dapat berupa desain, hasil analisis, aplikasi, atau saran perbaikan hasil analisis. Jangan menyatakan implementasi aplikasi wajib untuk studi yang hanya menganalisis.
 - Jika PI berupa desain, analisis, atau pengembangan keamanan komputer, jaringan, atau infrastruktur TI (contoh dalam pedoman: IoT, cloud computing, smart home, smart city), sajikan langkah dan luaran yang sesuai, seperti desain, analisis, sistem, atau saran perbaikan.
@@ -81,7 +101,7 @@ Bagian akhir: Daftar Pustaka dan Lampiran [PDF 15 / cetak 14]. Minimal 10 refere
 - TNR: judul bagian 14 pt tebal kapital; isi 12 pt normal; subbagian 12 pt tebal. Baris format menyebut subbagian `HURUF KAPITAL`, tetapi rincian berikutnya mengatur Title Case (awal tiap kata kapital kecuali kata tugas/sambung). Contoh subbagian memakai Title Case; catat konflik, ikuti contoh sambil konfirmasi bila disyaratkan institusi [PDF 16-17 / cetak 15-16; PDF 34 / cetak 33]. Isi lampiran 8 pt spasi 1 [PDF 16 / cetak 15].
 - Bagian dan subbagian memakai angka Arab mengikuti hierarki (1, 1.1, 2.2.1). Tidak boleh subbagian tunggal atau sub-subbagian tunggal pada induk yang sama. Nomor dan judul bagian di tengah, 14 pt tebal kapital; nomor dan judul subbagian dari kiri, 12 pt tebal, kapital di awal kata kecuali `di, ke, dari, yang, antara, pada, untuk, tentang, dengan, dan, atau, sejak, setelah, karena` [PDF 16-17 / cetak 15-16]. Lampiran 8: seluruh nomor subbagian di kiri; jarak judul bagian besar ke tulisan `3X enter (enter ketiga)`; jarak antar-subbagian `2X enter (enter kedua)` [PDF 34 / cetak 33]. Jangan salah baca baris kosong otomatis sebagai kebutuhan menekan Enter tiga kali pada aplikasi tertentu; cek hasil tampilan.
 - Bagian awal: angka Romawi kecil di tengah bawah, 2 cm dari bawah. Halaman Judul dan Pengesahan dihitung tetapi angka tidak ditampilkan. Bagian pokok: angka Arab, halaman pertama Bagian 1 bernomor 1; halaman pertama setiap bab di tengah bawah, halaman lainnya kanan atas. Bagian akhir: nomor `L-1`, `L-2` dan seterusnya di tengah bawah [PDF 17 / cetak 16].
-- Caption gambar/grafik di bawah tengah; caption tabel di atas tengah; judul kolom tabel tidak tebal; judul sampai isi tabel spasi 1. Layout tabel bisa disesuaikan; gunakan format formal tiga garis batas horizontal (borderless vertikal). Tabel bersambung ke halaman berikutnya harus memiliki judul dan kepala kolom pada tiap halaman; pedoman menunjuk `Layout > Repeat header rows`, sehingga cek apakah caption dan kepala tabel keduanya tampil sesuai maksud [PDF 17 / cetak 16]. Nomor mengikuti bagian, misalnya `Gambar 3.1` dan `Tabel 3.1`. Setiap rujukan dalam teks wajib menyebutkan nomornya secara eksplisit, bukan `gambar di atas/bawah` [PDF 17-18 / cetak 16-17]. Klasifikasi jenis tabel, diagram sistem (Flowchart, UML, Navigasi), screenshot antarmuka, dan grafik monokrom diatur rinci dalam `references/visual-dan-lampiran-kode.md`. Pastikan juga daftar gambar/tabel konsisten dengan naskah.
+- Caption gambar/grafik di bawah tengah; caption tabel di atas tengah; judul kolom tabel tidak tebal; judul sampai isi tabel spasi 1. Layout tabel bisa disesuaikan; gunakan format formal tiga garis batas horizontal (borderless vertikal). Tabel bersambung ke halaman berikutnya harus memiliki judul dan kepala kolom pada tiap halaman; pedoman menunjuk `Layout > Repeat header rows`, sehingga cek apakah caption dan kepala tabel keduanya tampil sesuai maksud [PDF 17 / cetak 16]. Nomor mengikuti bagian, misalnya `Gambar 3.1` dan `Tabel 3.1`. Setiap rujukan dalam teks wajib menyebutkan nomornya secara eksplisit, bukan `gambar di atas/bawah` [PDF 17-18 / cetak 16-17]. Klasifikasi jenis tabel, diagram sistem (Flowchart, UML, Navigasi), screenshot antarmuka, dan grafik monokrom diatur rinci dalam `references/visual-dan-lampiran-kode.md` dan `references/uml-and-diagram-conventions.md`. Spasi setelah titik nomor (`Gambar 3. 1`) muncul di 31,8% caption korpus dan harus dikoreksi. Pastikan juga daftar gambar/tabel konsisten dengan naskah.
 
 ## 5. Daftar pustaka dan sitasi [PDF 18-19 / cetak 17-18]
 
@@ -98,7 +118,7 @@ Bagian akhir: Daftar Pustaka dan Lampiran [PDF 15 / cetak 14]. Minimal 10 refere
 
 ## 7. Bimbingan, sidang, dan penyerahan
 
-Baca `references/administrasi.md` untuk tugas bimbingan, jadwal, berkas, dan pengumpulan. Untuk standar perancangan visual, prompt pembuatan diagram AI yang bebas slop, pemisahan diagram alur kerja vs alur metodologi, pemodelan UML, navigasi, storyboard, serta aturan batasan masalah dan tinjauan pustaka, baca `references/pedoman-visual-dan-evaluasi.md`. Syarat dari pedoman 2025 perlu dicek ulang pada kanal resmi sebelum dipakai sebagai prosedur terkini.
+Baca `references/administrasi.md` untuk tugas bimbingan, jadwal, berkas, dan pengumpulan. Untuk memilih alur baca dan kontrak kerja lintas agen, baca `references/agent-playbook.md`. Untuk spesifikasi UML, diagram, caption, dan contoh sumber PlantUML/Mermaid, baca `references/uml-and-diagram-conventions.md`. Untuk standar perancangan visual, larangan gambar AI slop, pemisahan diagram alur kerja vs alur metodologi, navigasi, storyboard, serta evaluasi metrik, baca `references/pedoman-visual-dan-evaluasi.md`. Syarat dari pedoman 2025 perlu dicek ulang pada kanal resmi sebelum dipakai sebagai prosedur terkini.
 
 ## Ketidakselarasan yang tidak boleh disembunyikan
 
@@ -115,6 +135,10 @@ Baca `references/ketidakselarasan.md` untuk daftar 18 konflik dan contoh. Jangan
 
 ## Rujukan pendamping
 
+- `references/agent-playbook.md`: peta bacaan, hierarki otoritas, kontrak kerja, dan prompt siap pakai untuk semua agen AI.
+- `references/empirical-corpus-profile.md`: metode dan angka profil 1.077 PI Informatika 2025-2026 (148 karya inti, 64 teks penuh).
+- `references/writing-style-patterns.md`: pola judul, abstrak, Bab I-IV, kalimat, dan cacat umum pada korpus.
+- `references/uml-and-diagram-conventions.md`: frekuensi, anatomi, caption, gaya, contoh PlantUML/Mermaid, dan audit UML.
 - `references/alur-audit.md`: input audit, pemeriksaan isi dan visual, bukti dan status laporan.
 - `references/draf-dokumen.md`: urutan draf lengkap, inden alinea, placeholder kuning, dan cek DOCX/PDF.
 - `references/penelitian-terdahulu.md`: contoh tabel perbandingan dan sintesis gap berbasis teks artikel yang diperiksa.

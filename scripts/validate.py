@@ -51,6 +51,10 @@ def main() -> None:
         "references/contoh-dan-lampiran.md",
         "references/konflik-visual-lampiran.md",
         "references/pedoman-visual-dan-evaluasi.md",
+        "references/agent-playbook.md",
+        "references/empirical-corpus-profile.md",
+        "references/writing-style-patterns.md",
+        "references/uml-and-diagram-conventions.md",
     }, "SKILL.md must reference every packaged reference")
     for relative in references:
         check((ROOT / relative).is_file(), f"missing reference: {relative}")

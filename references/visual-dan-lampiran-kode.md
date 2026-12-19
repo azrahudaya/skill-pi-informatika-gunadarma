@@ -2,6 +2,8 @@
 
 Gunakan panduan ini saat PI memuat tabel data, diagram alur, arsitektur sistem, rancangan antarmuka, grafik numerik, atau listing program. Pedoman 2025 mengatur posisi caption dan penomoran [PDF 17-18 / cetak 16-17] serta memperbolehkan listing program sebagai lampiran [PDF 15 / cetak 14]. Grafik dan diagram bukan wajib ada pada setiap subbagian; pedoman tidak mensyaratkannya. Pilih visual hanya bila ia membantu pembaca memeriksa angka, alur pemrosesan, atau perbandingan yang sulit dipahami melalui prosa semata. Jangan mengisi ruang halaman demi mengejar ketebalan naskah dengan visual yang berulang atau tanpa makna analitis.
 
+Fakta korpus (148 karya inti, 5.224 caption gambar): 94,6% caption memakai Title Case, 82% gambar berada di Bab III, dan 31,8% caption gambar menulis `Gambar 3. 1` dengan spasi setelah titik (tabel 30,6%). Spasi itu kesalahan tulis, bukan format. Median 28 gambar dan 9 tabel per karya. Untuk spesifikasi UML dan diagram sistem, baca `uml-and-diagram-conventions.md`.
+
 ## 1. Aturan penomoran, caption, dan rujukan naskah
 
 1. Penomoran berbasis bab: nomor gambar dan tabel menggunakan format dua angka yang dipisahkan titik, yaitu `[Nomor Bagian].[Nomor Urut]`. Contoh: `Gambar 3.1` adalah gambar pertama pada Bagian 3, dan `Tabel 2.2` adalah tabel kedua pada Bagian 2 [PDF 17 / cetak 16]. Penomoran diulang dari angka 1 pada setiap bab baru.
@@ -40,12 +42,13 @@ Gunakan panduan ini saat PI memuat tabel data, diagram alur, arsitektur sistem, 
 
 1. Diagram Alur (Flowchart):
    - Menggambarkan logika prosedural eksekusi program atau alur metodologi penelitian.
-   - Wajib mematuhi standar simbol baku ISO/ANSI: terminator (elips/kapsul) untuk awal dan akhir, proses (persegi panjang) untuk kalkulasi/tindakan internal, keputusan (belah ketupat) untuk percabangan ya/tidak, input/output (jajar genjang) untuk baca/tulis data, serta konektor lingkaran untuk sambungan alur pada halaman yang sama.
+   - Gunakan simbol baku: terminator (elips/kapsul) untuk awal dan akhir, proses (persegi panjang) untuk kalkulasi/tindakan internal, keputusan (belah ketupat) untuk percabangan ya/tidak, input/output (jajar genjang) untuk baca/tulis data, serta konektor lingkaran untuk sambungan alur pada halaman yang sama. Pedoman tidak mengatur simbol secara rinci; ini standar praktik.
    - Setiap garis panah alur harus memiliki arah yang tegas dan tidak boleh bercabang tanpa blok keputusan.
 2. Unified Modeling Language (UML):
    - Use Case Diagram: memetakan interaksi fungsional antara aktor pengguna dengan sistem. Aktor digambarkan dengan figur orang atau kotak sistem, use case digambarkan dengan elips horizontal, relasi include/extend menggunakan garis putus-putus berarah panah.
    - Activity Diagram: menggambarkan alur aktivitas sistem, status awal (lingkaran solid), status akhir (lingkaran cincin solid), aktivitas (persegi panjang berujung bulat), percabangan/decision (belah ketupat), dan swimlane vertikal jika melibatkan aktor dan server yang berbeda.
    - Class Diagram / Entity Relationship Diagram: memetakan struktur entitas data, atribut, tipe, serta relasi kardinalitas (1:1, 1:N, M:N).
+   - Detail anatomi, jumlah elemen, caption, dan contoh sumber PlantUML/Mermaid ada di `uml-and-diagram-conventions.md`.
 3. Struktur Navigasi Sistem:
    - Digunakan pada aplikasi web, mobile, atau multimedia interaktif.
    - Terdiri atas 4 pola baku: (1) Linier (alur sekuensial satu arah dari halaman awal ke akhir); (2) Non-Linier (bebas berpindah antarmenu tanpa urutan kaku); (3) Hierarki (pola pohon bercabang dari menu utama ke submenu bertingkat); (4) Campuran / Komposit (kombinasi hierarki dan linier yang paling umum dipakai pada aplikasi modern).
@@ -68,6 +71,8 @@ Gunakan panduan ini saat PI memuat tabel data, diagram alur, arsitektur sistem, 
    - Skala sumbu kuantitas (terutama diagram batang) harus dimulai dari angka nol untuk mencegah pembacaan panjang batang yang menyesatkan. Buat keluaran PNG RGB resolusi tinggi (minimal 1600 piksel sisi panjang atau 300 DPI) atau format vektor.
 
 ## 6. Lampiran listing program lengkap
+
+Korpus menemukan 69 caption listing/kode di Daftar Gambar (1,3% dari caption gambar) dan beberapa karya menempelkan kode sebagai gambar di Bab III. Pedoman menempatkan listing program di Lampiran dengan font monospasi 8 pt, spasi tunggal [PDF 15-16 / cetak 14-15]. Bila kode perlu tampil di Bab III, tulis sebagai blok teks, bukan tangkapan layar; bila hanya ada di lampiran, tetap ikuti ketentuan lampiran. Jangan menjadikan kebiasaan korpus sebagai pembenaran.
 
 1. Tentukan seluruh kode yang benar-benar dipakai untuk hasil yang dilaporkan: skrip utama, prapemrosesan, konfigurasi nonrahasia, analisis lanjutan, pembuat grafik, dan penguji yang relevan. Bukan hanya daftar nama berkas atau cuplikan beberapa fungsi. Berkas sumber elektronik tetap disertakan dengan manifest nama, versi, peran, dan hash SHA-256. Jangan sertakan lingkungan virtual, paket pihak ketiga, cache, dataset pribadi, token, kata sandi, atau kredensial.
 2. Masukkan seluruh kode proyek yang relevan ke lampiran naskah dalam urutan yang logis, satu judul lampiran per berkas, dengan nomor baris bila memungkinkan dan font monospasi 8 pt, spasi tunggal sesuai ketentuan isi lampiran [PDF 16 / cetak 15]. Jika volume kode terlalu besar untuk berkas cetak, jelaskan pemisahan: lampiran naskah berisi kode yang diperlukan untuk mereproduksi hasil utama, sedangkan arsip elektronik menyimpan seluruh kode proyek; jangan mengklaim lampiran cetak berisi semuanya jika ada yang hanya di arsip.

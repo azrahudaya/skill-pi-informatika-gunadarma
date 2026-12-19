@@ -1,80 +1,69 @@
-# Pedoman visual, diagram AI, gambar, dan metodologi evaluasi PI
+# Standar visual, diagram, dan evaluasi PI Informatika
 
-Gunakan panduan ini saat membuat, mengaudit, atau merevisi ilustrasi sistem, perancangan diagram, visual berbasis data, serta skema metodologi pada Penulisan Ilmiah Informatika Gunadarma.
+Gunakan panduan ini saat membuat atau mengaudit ilustrasi sistem, diagram, grafik hasil, dan skema metodologi. Sumber aturan: pedoman 2025 (caption dan penomoran, PDF 17-18) dan profil empiris korpus (`empirical-corpus-profile.md`). Label `WAJIB`, `SARAN`, dan `POLA` dipakai secara eksplisit.
 
-## 1. Standar diagram yang digenerate AI dan tool visual
+## 1. Prinsip umum
 
-Saat membuat diagram menggunakan AI (Midjourney, ChatGPT Canvas, DALL-E) atau tool diagram berbasis kode (draw.io, Mermaid, Graphviz, PlantUML):
+- Visual hanya dipakai bila membantu pembaca memeriksa angka, alur, atau perbandingan. Pedoman tidak mewajibkan jumlah gambar minimum dan tidak melarang bagian tanpa gambar.
+- Default warna: hitam putih atau abu-abu kontras tinggi, latar putih, tanpa gradien, bayangan, 3D, atau dekorasi. Korpus menunjukkan mayoritas diagram monokrom, dengan sebagian kecil header swimlane atau elips berwarna.
+- Setiap gambar dan tabel dirujuk nomornya di teks (`Gambar 3.1`, `Tabel 3.1`) dan caption sinkron dengan Daftar Gambar/Tabel (`WAJIB`, PDF 17-18).
+- Jangan menyalin gambar dari sumber lain tanpa atribusi `(Sumber: Penulis, Tahun)` di caption dan entri daftar pustaka.
 
-1. Larangan AI slop dan dekorasi non-akademik:
-   - DILARANG menggunakan gaya 3D glossy, gradien warna warni neon, bayangan berlebihan (*drop shadow* tebal), atau karakter ilustrasi kartun generik.
-   - DILARANG menghasilkan teks berbahasa asing acak/gibberish yang sering dibuat oleh model difusi gambar AI. Semua teks label diagram WAJIB menggunakan Bahasa Indonesia baku yang tajam dan terbaca jelas.
-   - Jika menggunakan AI image generator, tambahkan prompt pembatas: `"clean academic technical diagram, draw.io style, flat design, white background, high-contrast monochrome/subtle grayscale, crisp legible typography, sharp vector outlines, Indonesian language labels"`.
-2. Format dan resolusi ekspor:
-   - Ekspor dalam format PNG resolusi tinggi (minimal 2400 piksel sisi panjang atau 300 DPI) atau format vektor SVG.
-   - Canvas berlatar putih bersih (background #FFFFFF), bukan transparan, agar kontras garis dan teks tidak rusak saat dirender ke PDF atau dicetak pada kertas HVS.
-3. Keterbacaan fotokopi (Grayscale Safe):
-   - Diagram harus tetap terbaca 100% saat difotokopi hitam putih. Gunakan outline tegas (minimal 1.5 pt), teks sans-serif (Arial, Helvetica, atau Segoe UI) ukuran minimal 10 pt, serta arsiran atau label teks langsung untuk membedakan jalur/blok.
+## 2. Standar generate diagram dengan AI atau tool kode
 
-## 2. Katalog variasi diagram wajib dalam PI Informatika
+1. Jangan memakai generator gambar difusi untuk diagram teknis (use case, activity, class, ERD, flowchart, arsitektur). Gunakan PlantUML, Mermaid, draw.io, atau alat vektor. Generator gambar AI berisiko menghasilkan teks gibberish dan simbol yang salah.
+2. Bila tetap memakai prompt gambar AI untuk ilustrasi nonteknis, batasi: `clean academic technical diagram, flat design, white background, high-contrast monochrome, crisp legible typography, Indonesian labels`. Periksa ulang semua teks secara visual.
+3. Ekspor PNG minimal 2400 piksel sisi panjang atau 300 DPI, atau SVG. Latar putih `#FFFFFF`, bukan transparan.
+4. Keterbacaan fotokopi: garis minimal 1-1.5 pt, label minimal 10 pt pada ukuran cetak, font sans-serif untuk diagram, tanpa garis super tipis atau abu-abu pucat.
+5. Anatomi, jumlah elemen, caption, dan sumber kode per jenis diagram diatur di `uml-and-diagram-conventions.md`.
 
-Setiap topik penelitian Informatika memiliki kebutuhan diagram pemodelan yang spesifik. Jangan mencampuradukkan diagram alur sistem dengan diagram metodologi penelitian.
+## 3. Katalog diagram menurut tipe PI
 
-### A. Diagram Metodologi Penelitian vs Diagram Alur Kerja Sistem (Pemisahan Gambar 3.1)
-- **Diagram Alur Kerja Sistem (System Workflow):**
-  - Menggambarkan jalannya data dan logika komputasi dari input pengguna (misal: pesan teks/voice note WhatsApp) -> validasi durasi/ukuran -> konversi audio FFmpeg -> inferensi STT & NLU -> interaksi konfirmasi -> penyimpanan database -> penjadwalan reminder -> pengiriman notifikasi akhir.
-  - Menggunakan simbol baku flowchart (Terminator oval, Proses persegi, Decision belah ketupat, I/O jajar genjang, Database silinder).
-- **Diagram Metodologi Penelitian (Research Methodology Flow):**
-  - Menggambarkan tahapan aktivitas peneliti dari awal hingga penarikan kesimpulan.
-  - Untuk metode Prototyping: digambarkan sebagai siklus iteratif (Planning -> Modeling -> Construction -> Deployment -> Communication) yang berputar jika sistem belum memadai, lalu bermuara ke tahap evaluasi empiris (evaluasi akurasi, latensi, dan analisis hasil).
-  - Untuk metode Waterfall: digambarkan sebagai tahapan linier bertingkat dari Analisis Kebutuhan hingga Pengujian dan Pemeliharaan.
+- Web, sistem informasi, mobile: Use Case, Activity, Class, ERD, Struktur Navigasi, rancangan halaman, tangkapan layar implementasi.
+- Machine learning: flowchart tahapan/CRISP-DM, diagram arsitektur model, grafik loss/accuracy, confusion matrix, classification report, Grad-CAM atau visual hasil lain.
+- IoT: diagram blok, skema rangkaian, flowchart alat, tabel pin/sensor, foto atau tangkapan hasil uji.
+- Game: use case/activity atau flowchart, struktur navigasi, storyboard, tangkapan layar.
+- Keamanan: topologi jaringan, flowchart skenario, diagram alur serangan/pertahanan, tabel hasil uji.
 
-### B. Pemodelan UML (Unified Modeling Language)
-- **Use Case Diagram:**
-  - Wajib memiliki batasan sistem (*system boundary*) berupa kotak persegi panjang yang membungkus semua use case elips.
-  - Aktor di luar kotak mewakili pihak yang berinteraksi (misalnya Aktor Pengguna Mahasiswa di sisi kiri dan Aktor Administrator di sisi kanan).
-  - Use case harus ringkas dan berorientasi fungsional bernilai (contoh: *Mengirim Voice Note*, *Mengonfirmasi Pengingat*, *Melihat Daftar Pengingat*, *Menandai Pengingat Selesai*, *Mengelola Pengguna*).
-  - DILARANG membuat use case untuk aksi mekanis sepele (seperti *Mengetik Nama*, *Menekan Tombol Poll*, *Membuka WhatsApp*).
-- **Activity Diagram:**
-  - Menggambarkan langkah-langkah pemrosesan sistem secara detail.
-  - Wajib menggunakan partisi jalur (*swimlane*) vertikal untuk memisahkan tanggung jawab: Jalur Pengguna (User), Jalur Antarmuka Bot (Client), dan Jalur Server / Backend API.
-  - Menyertakan status awal (lingkaran solid), aktivitas proses (persegi panjang bersudut bulat), percabangan kondisi (belah ketupat keputusan), dan status akhir (lingkaran cincin solid).
+Pemisahan penting: **diagram metodologi penelitian** (tahapan peneliti dari identifikasi masalah sampai kesimpulan) berbeda dari **diagram alur sistem** (alur data dan logika aplikasi). Untuk CRISP-DM, diagram metodologi menampilkan fase Business Understanding sampai Deployment; untuk aplikasi web, Activity Diagram menampilkan aksi pengguna dan respons sistem per proses. Jangan mencampur keduanya dalam satu gambar.
 
-### C. Storyboard dan Perancangan Antarmuka (Wireframe)
-- Digunakan untuk menggambarkan skenario percakapan atau alur navigasi aplikasi dari sudut pandang layar perangkat.
-- Disusun dalam format multi-panel (misal: 4 panel horizontal atau 2x2 grid) dengan judul panel dan nomor urut yang jelas.
-- Setiap panel menampilkan tahapan interaksi kunci (contoh pada bot: Panel 1 Registrasi Interaktif, Panel 2 Penerimaan Voice Note dan Poll Konfirmasi, Panel 3 Pengiriman Notifikasi Otomatis, Panel 4 Perintah Teks Manajemen).
-- Setiap panel diberi nomor dan caption resmi: `Gambar 3.X Storyboard Antarmuka Aplikasi`.
+Contoh struktur diagram metodologi yang lazim pada korpus: `Mulai -> Pengumpulan data -> Pra-pemrosesan -> Pelatihan model -> Evaluasi -> [valid?] -> Implementasi -> Selesai`, dengan cabang kembali ke pelatihan bila model belum memenuhi target. Untuk Waterfall: `Analisis kebutuhan -> Desain -> Implementasi -> Pengujian -> Pemeliharaan` linier. Untuk Prototype: siklus `Analisis -> Rancang -> Bangun -> Evaluasi` yang berulang.
 
-### D. Struktur Navigasi Aplikasi
-- Wajib membedakan 4 arsitektur navigasi baku:
-  1. *Linier:* alur berurutan satu arah dari halaman awal hingga selesai (cocok untuk wizard instalasi atau form pendaftaran bertahap).
-  2. *Non-Linier:* navigasi bebas di mana setiap halaman/menu dapat berpindah ke halaman mana pun tanpa aturan urutan.
-  3. *Hierarki:* struktur pohon bercabang dari menu utama ke sub-menu tingkat satu dan sub-menu tingkat dua.
-  4. *Campuran / Komposit:* kombinasi hierarki pada menu utama dengan alur linier pada transaksi atau proses tertentu (arsitektur paling umum pada aplikasi modern).
+## 4. Struktur isi yang didukung data korpus
 
-## 3. Standar grafik hasil evaluasi kuantitatif
+Butir berikut adalah `SARAN` atau `POLA`, bukan kutipan pedoman, kecuali disebut `WAJIB`.
 
-1. Diagram Batang (Bar Chart):
-   - Wajib dimulai dari angka 0 pada sumbu Y (kuantitas) agar perbandingan visual panjang batang akurat dan tidak bias.
-   - Berikan nilai angka di atas setiap batang (*data labels*) agar pembaca tidak perlu mengira-ngira angka dari garis kisi.
-   - Pembedaan kategori menggunakan pola garis arsir (*hatching*), bukan warna pelangi.
-2. Histogram dan Distribusi Frekuensi:
-   - Digunakan untuk menampilkan sebaran data empiris (misal: distribusi Word Error Rate per voice note, distribusi durasi rekaman, atau distribusi skor SUS).
-   - Cantumkan garis vertikal putus-putus untuk menandai nilai rata-rata (mean) dan median.
-3. Grafik Latensi dan Komposisi Waktu (Stacked Bar / Area):
-   - Membedakan porsi waktu pemrosesan per komponen (misal: waktu unduh audio, konversi FFmpeg, inferensi Whisper, inferensi GPT, dan latensi jaringan).
+1. Subbab 1.1 Latar Belakang: median 5 paragraf dan 423 kata pada 64 teks penuh. Pedoman mewajibkan minimal 3 alinea (`WAJIB`, PDF 12). Pola yang kuat: konteks/masalah, teknologi, masalah konkret, celah penelitian, solusi dan judul.
+2. Subbab 1.2: `Batasan Masalah` dan `Ruang Lingkup` sama sering (63 dan 62 karya). Isi batas konkret: data, fitur, platform, pengecualian, batas kuantitatif bila relevan. Jangan memaksakan nama salah satu judul bila pembimbing memakai yang lain.
+3. Subbab 1.4 Metode Penelitian: dua alinea lazim, tahapan kronologis dan perangkat keras/lunak (`WAJIB` isi, PDF 13). Sebut metode secara eksplisit dan urutan tahapnya.
+4. Bab II: definisikan istilah kunci judul; minimal dua artikel jurnal/prosiding (`WAJIB`, PDF 13). Tabel penelitian terdahulu ditemukan di 36,5% karya inti, bukan kewajiban.
+5. Bab III: urutan mengikuti tipe PI. Web: Analisis Kebutuhan -> Perancangan (UML, navigasi, UI) -> Implementasi -> Pengujian. ML: CRISP-DM dan evaluasi metrik. IoT: blok/rangkaian/flowchart -> program -> uji coba alat. Kode program ditulis sebagai teks monospasi 8 pt di Lampiran (`WAJIB` format lampiran, PDF 16); menempel kode sebagai gambar di Bab III adalah `POLA` yang perlu dikoreksi.
 
-## 4. Struktur naskah Bab 1 sampai Bab 3
+## 5. Grafik hasil evaluasi
 
-1. **Subbab 1.2: Batasan Masalah:**
-   - Memakai judul `Batasan Masalah`.
-   - Wajib memuat batasan kuantitatif terukur: batasan format audio/data masukan (format yang didukung, durasi maksimal per berkas, ukuran maksimal file), batasan fungsional (jumlah toleransi pengiriman notifikasi pengingat, batasan pengenalan bahasa), batasan lingkungan operasional (API yang dipakai, sistem operasi), dan batasan tingkatan hak akses pengguna.
-2. **Subbab 1.4: Metode Penelitian:**
-   - Menjabarkan tahapan SDLC yang dipilih secara kronologis dan prosedural, bukan hanya menyebut nama metodenya.
-3. **Bab 2: Tinjauan Pustaka:**
-   - Wajib mendefinisikan seluruh istilah kunci yang ada pada judul karya ilmiah (misal: definisi kecerdasan buatan, speech recognition, model transformer Whisper, natural language understanding LLM, voice note, arsitektur bot WhatsApp, dan SQLite).
-   - Memuat minimal dua artikel jurnal atau prosiding ilmiah pendukung yang relevan.
-4. **Bab 3: Pembahasan dan Implementasi:**
-   - Kode program berupa teks tercetak asli dengan font monospasi, bukan gambar screenshot.
-   - Menyajikan pengujian fungsional black-box serta pengujian akurasi kuantitatif.
+1. Diagram batang: sumbu Y mulai dari nol; beri nilai di atas batang atau sumbu yang jelas; pembedaan seri memakai arsiran, pola garis, atau penanda bentuk, bukan palet warna pelangi.
+2. Histogram/distribusi: tampilkan sumbu dan rentang; garis mean/median bila relevan.
+3. Grafik training/validation: satu sumbu untuk accuracy/loss, label epoch, legenda singkat, sumbu mulai dari nilai yang wajar (boleh bukan nol untuk loss).
+4. Confusion matrix: label kelas lengkap, angka di setiap sel, diagonal diberi penekanan teks atau arsiran; hindari colormap pelangi, pakai skala abu-abu atau satu warna netral.
+5. Grafik evaluasi kualitatif (Grad-CAM, word cloud, contoh prediksi): sertakan keterangan kelas dan alasan pemilihan contoh; jangan memakai gambar generatif.
+
+## 6. Ringkasan metode dan metrik yang lazim
+
+Berdasarkan 64 teks penuh:
+
+- Web: black box testing 100%, Waterfall 75%, UAT 65%, Prototype 55%. Metrik fungsional: jumlah skenario lulus/gagal, persentase kelulusan, skor UAT/SUS bila ada.
+- ML: CRISP-DM 60%, accuracy 95%, precision/recall 70%, confusion matrix 65%, F1 60%, k-fold 25%. Laporkan split data, jumlah sampel, metrik di data uji, dan tabel per kelas.
+- IoT: Prototype 100%, pengujian alat 60%. Laporkan kondisi uji (jarak, waktu, sensor), jumlah percobaan, keberhasilan.
+- Game: black box 83%, SUS 67%.
+- Keamanan: metrik klasifikasi (accuracy 86%, F1 71%) atau tabel skenario/kerentanan.
+
+Jangan mengklaim suatu metode dipakai hanya karena istilahnya muncul sekali. Pilih metode yang benar-benar dijalankan dan jelaskan tahapannya. Jangan mengarang angka evaluasi; tandai `belum diuji` bila data belum ada.
+
+## 7. Verifikasi visual minimum
+
+1. Periksa PDF final, bukan hanya teks: caption tabel di atas, caption gambar di bawah, keduanya di tengah; nomor tanpa spasi (`Gambar 3.1`).
+2. Rujukan nomor gambar/tabel ada di paragraf sebelumnya atau di sekitarnya.
+3. Semua item di Daftar Gambar dan Daftar Tabel cocok nomor, judul, dan halaman.
+4. Grafik terbaca saat dicetak hitam putih; teks tidak terpotong; legenda tidak menutupi data.
+5. Diagram UML mengikuti `uml-and-diagram-conventions.md`: label konsisten, tidak ada node buntu, caption benar, tidak ada gambar buram atau tangkapan kanvas editor.
+6. Laporkan status `sesuai`, `tidak sesuai`, `belum dapat diuji`, atau `pedoman ambigu` per butir, dengan bukti halaman atau bagian.
