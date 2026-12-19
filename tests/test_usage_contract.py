@@ -8,9 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class UsageContractTest(unittest.TestCase):
-    def test_readme_has_indonesian_onboarding_and_prompts(self) -> None:
+    def test_readme_has_english_onboarding_and_prompts(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        for phrase in ("## Mulai di sini", "## Contoh permintaan", "audit format", "kerangka PI", "sidang"):
+        for phrase in ("## Quick start", "## Quick prompts", "audit", "outline", "defense"):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, readme)
 
@@ -62,8 +62,8 @@ class UsageContractTest(unittest.TestCase):
 
     def test_reuse_status_is_explicit_without_granting_new_rights(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("belum menetapkan lisensi penggunaan ulang", readme)
-        self.assertIn("tidak disertakan", readme)
+        self.assertIn("No reuse license has been granted", readme)
+        self.assertIn("not included", readme)
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         self.assertIn("license: Proprietary", skill)
 

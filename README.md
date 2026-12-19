@@ -1,66 +1,44 @@
-# Skill PI Informatika Gunadarma
+<div align="center">
+  <img src="assets/logo-gunadarma.png" alt="Universitas Gunadarma" width="360">
+  <h1>Gunadarma PI Skill</h1>
+  <p><strong>Write, audit, and generate UML for Gunadarma Informatics Penulisan Ilmiah (PI).</strong><br>
+  Official 2025 guideline plus an empirical profile of 1,077 recent PI works from GDLib.</p>
+</div>
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
-![Agent](https://img.shields.io/badge/Agent-Claude_Code_%7C_Codex_%7C_Hermes_%7C_Cursor-412991?style=flat)
-![Gunadarma University](https://img.shields.io/badge/Guidelines-Universitas_Gunadarma_2025-blue?style=flat)
-![Corpus](https://img.shields.io/badge/Corpus-1.077_PI_2025--2026-2ea44f?style=flat)
-![License](https://img.shields.io/badge/License-Proprietary-orange?style=flat)
+<div align="center">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Guidelines 2025" src="https://img.shields.io/badge/Guidelines-2025-1F6FEB?style=flat-square&logo=googledocs&logoColor=white">
+  <img alt="Corpus 1,077 PI" src="https://img.shields.io/badge/Corpus-1%2C077%20PI-2EA44F?style=flat-square">
+  <img alt="License Proprietary" src="https://img.shields.io/badge/License-Proprietary-orange?style=flat-square">
+</div>
 
-![Thumbnail PI Informatika Gunadarma](assets/thumbnail.png)
+## Works with
 
-AI agent skill for writing, structuring, auditing, and generating diagrams for Scientific Papers (Penulisan Ilmiah / PI) at Gunadarma University, Informatics study program. Basis: official 2025 guidelines plus an empirical profile of 1.077 recent PI works from the campus digital library (GDLib): 148 core works downloaded, 64 full texts analyzed, 567 UML diagram captions from 56 works, and 72 diagram pages inspected visually.
+<div align="center">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97706?style=flat-square&logo=claudecode&logoColor=white">
+  <img alt="OpenAI Codex" src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPk9wZW5BSTwvdGl0bGU%2BPHBhdGggZD0iTTIyLjI4MTkgOS44MjExYTUuOTg0NyA1Ljk4NDcgMCAwIDAtLjUxNTctNC45MTA4IDYuMDQ2MiA2LjA0NjIgMCAwIDAtNi41MDk4LTIuOUE2LjA2NTEgNi4wNjUxIDAgMCAwIDQuOTgwNyA0LjE4MThhNS45ODQ3IDUuOTg0NyAwIDAgMC0zLjk5NzcgMi45IDYuMDQ2MiA2LjA0NjIgMCAwIDAgLjc0MjcgNy4wOTY2IDUuOTggNS45OCAwIDAgMCAuNTExIDQuOTEwNyA2LjA1MSA2LjA1MSAwIDAgMCA2LjUxNDYgMi45MDAxQTUuOTg0NyA1Ljk4NDcgMCAwIDAgMTMuMjU5OSAyNGE2LjA1NTcgNi4wNTU3IDAgMCAwIDUuNzcxOC00LjIwNTggNS45ODk0IDUuOTg5NCAwIDAgMCAzLjk5NzctMi45MDAxIDYuMDU1NyA2LjA1NTcgMCAwIDAtLjc0NzUtNy4wNzI5em0tOS4wMjIgMTIuNjA4MWE0LjQ3NTUgNC40NzU1IDAgMCAxLTIuODc2NC0xLjA0MDhsLjE0MTktLjA4MDQgNC43NzgzLTIuNzU4MmEuNzk0OC43OTQ4IDAgMCAwIC4zOTI3LS42ODEzdi02LjczNjlsMi4wMiAxLjE2ODZhLjA3MS4wNzEgMCAwIDEgLjAzOC4wNTJ2NS41ODI2YTQuNTA0IDQuNTA0IDAgMCAxLTQuNDk0NSA0LjQ5NDR6bS05LjY2MDctNC4xMjU0YTQuNDcwOCA0LjQ3MDggMCAwIDEtLjUzNDYtMy4wMTM3bC4xNDIuMDg1MiA0Ljc4MyAyLjc1ODJhLjc3MTIuNzcxMiAwIDAgMCAuNzgwNiAwbDUuODQyOC0zLjM2ODV2Mi4zMzI0YS4wODA0LjA4MDQgMCAwIDEtLjAzMzIuMDYxNUw5Ljc0IDE5Ljk1MDJhNC40OTkyIDQuNDk5MiAwIDAgMS02LjE0MDgtMS42NDY0ek0yLjM0MDggNy44OTU2YTQuNDg1IDQuNDg1IDAgMCAxIDIuMzY1NS0xLjk3MjhWMTEuNmEuNzY2NC43NjY0IDAgMCAwIC4zODc5LjY3NjVsNS44MTQ0IDMuMzU0My0yLjAyMDEgMS4xNjg1YS4wNzU3LjA3NTcgMCAwIDEtLjA3MSAwbC00LjgzMDMtMi43ODY1QTQuNTA0IDQuNTA0IDAgMCAxIDIuMzQwOCA3Ljg3MnptMTYuNTk2MyAzLjg1NThMMTMuMTAzOCA4LjM2NCAxNS4xMTkyIDcuMmEuMDc1Ny4wNzU3IDAgMCAxIC4wNzEgMGw0LjgzMDMgMi43OTEzYTQuNDk0NCA0LjQ5NDQgMCAwIDEtLjY3NjUgOC4xMDQydi01LjY3NzJhLjc5Ljc5IDAgMCAwLS40MDctLjY2N3ptMi4wMTA3LTMuMDIzMWwtLjE0Mi0uMDg1Mi00Ljc3MzUtMi43ODE4YS43NzU5Ljc3NTkgMCAwIDAtLjc4NTQgMEw5LjQwOSA5LjIyOTdWNi44OTc0YS4wNjYyLjA2NjIgMCAwIDEgLjAyODQtLjA2MTVsNC44MzAzLTIuNzg2NmE0LjQ5OTIgNC40OTkyIDAgMCAxIDYuNjgwMiA0LjY2ek04LjMwNjUgMTIuODYzbC0yLjAyLTEuMTYzOGEuMDgwNC4wODA0IDAgMCAxLS4wMzgtLjA1NjdWNi4wNzQyYTQuNDk5MiA0LjQ5OTIgMCAwIDEgNy4zNzU3LTMuNDUzN2wtLjE0Mi4wODA1TDguNzA0IDUuNDU5YS43OTQ4Ljc5NDggMCAwIDAtLjM5MjcuNjgxM3ptMS4wOTc2LTIuMzY1NGwyLjYwMi0xLjQ5OTggMi42MDY5IDEuNDk5OHYyLjk5OTRsLTIuNTk3NCAxLjQ5OTctMi42MDY3LTEuNDk5N1oiLz48L3N2Zz4%3D&logoColor=white">
+  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white">
+  <img alt="Windsurf" src="https://img.shields.io/badge/Windsurf-0B996E?style=flat-square&logo=windsurf&logoColor=white">
+  <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white">
+  <img alt="Gemini CLI" src="https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
+  <img alt="Hermes Agent" src="https://img.shields.io/badge/Hermes_Agent-7C3AED?style=flat-square">
+</div>
 
-Compatible with Claude Code, OpenAI Codex, Hermes Agent, Cursor, Windsurf, GitHub Copilot, and any agent that can read Markdown files. Read the rule specification in [`SKILL.md`](SKILL.md).
+Suitable for: drafting Bab I-IV, formatting and content audits, reference checks, Use Case / Activity / Class / ERD diagram generation, prior-research tables, and defense preparation. Works with any agent that can read Markdown; no MCP or vendor API required.
 
-## Workflow Architecture
+## Corpus at a glance
 
-```text
-+------------------------------------------------------------------+
-| Scientific Manuscript (Draft DOCX / LyX / Rendered PDF)          |
-+-------------------------------|----------------------------------+
-                                |
-                                v
-+------------------------------------------------------------------+
-| Gunadarma PI 2025 Skill Engine, grounded in 1.077 recent PI      |
-|                                                                  |
-|  [Guideline 2025]    : 36 pages, 18 conflicts, page citations    |
-|  [Empirical Profile] : Abstract, length, chapter, reference norms|
-|  [Writing Patterns]  : Bab I-IV moves, sentence and citation use |
-|  [UML & Diagrams]    : Use Case, Activity, Class, ERD, captions  |
-|  [Visuals & Code]    : Monochrome charts, code appendix          |
-|  [Agent Playbook]    : Reading map, authority order, prompts     |
-+-------------------------------|----------------------------------+
-                                |
-                                v
-+------------------------------------------------------------------+
-| Evidence-Led Audit or Draft Deliverable                          |
-|   - Status: sesuai / tidak sesuai / belum dapat diuji / ambigu   |
-|   - Evidence: location in manuscript, guideline page, action     |
-+------------------------------------------------------------------+
-```
+| Layer | Scale |
+| --- | ---: |
+| GDLib PI records (Informatics, 2025-2026 index) | 1,077 |
+| Works downloaded with five core PDFs | 148 |
+| Full texts (Bab I-IV) analyzed | 64 |
+| UML diagram captions from 56 works | 567 |
+| Diagram pages inspected visually | 72 |
 
-## Yang diperkuat di versi 1.1
+Empirical defaults now built into the skill: Bab I median 1,226 words; Bab III median 7,347 words; 1.1 Latar Belakang median 5 paragraphs; abstract median 224 words (guideline still caps at 200); median 25 references; median 28 figures and 9 tables; UML used in 46% of works (web 73%, mobile 67%, ML 32%). Common defects flagged automatically: abstract over 200 words (70%), missing English abstract (51%), `Gambar 3. 1` caption spacing (32%), no DOI (70% of entries), and 4-level subsection numbering (17%).
 
-| Berkas | Isi |
-| --- | --- |
-| `references/empirical-corpus-profile.md` | Metode sampling GDLib, komposisi 1.077 judul, 148 karya inti, 64 teks penuh, angka abstrak, panjang bab, referensi, caption, UML, metode, tipografi |
-| `references/writing-style-patterns.md` | Pola judul, abstrak, Bab I sampai Bab IV per tipe PI, gaya kalimat, dan cacat yang sering muncul |
-| `references/uml-and-diagram-conventions.md` | Kapan UML dipakai, jumlah dan urutan diagram, anatomi Use Case, Activity, Class, ERD, Sequence, Flowchart, Navigation, Wireframe, caption, contoh PlantUML/Mermaid, checklist audit |
-| `references/agent-playbook.md` | Peta bacaan per tugas, hierarki otoritas `WAJIB`/`SARAN`/`POLA`/`AMBIGU`, kontrak kerja agen, prompt siap pakai |
-
-Temuan kunci: web 73% dan mobile 67% memakai UML (terutama Use Case, Activity, Class, ERD), ML 32% memakai UML dan 60% memakai CRISP-DM. Activity Diagram mendominasi (333 gambar dari 53 karya). Cacat tersering: abstrak lebih dari 200 kata (70%), abstract Inggris tidak tersedia (51%), spasi nomor caption `Gambar 3. 1` (32%), DOI kurang (70% entri), dan subbagian level 4 (17%).
-
-## Mulai di sini
-
-Siapkan naskah PI versi terakhir. Untuk audit isi dan format yang lengkap, sertakan file sumber (misalnya DOCX atau LyX/LaTeX), PDF hasil render, dan PDF pedoman resmi. Kalau hanya ada teks, agent bisa memeriksa isi, tetapi tidak boleh memastikan margin, font, posisi caption, atau nomor halaman. Untuk sidang/pengumpulan, sertakan juga catatan revisi atau instruksi prodi terbaru bila ada. Jangan kirim identitas pribadi yang tidak diperlukan.
-
-1. Pasang skill lewat petunjuk di bawah, lalu mulai sesi agent baru.
-2. Berikan berkas yang tersedia dan pilih salah satu contoh permintaan.
-3. Periksa laporan: tiap temuan harus punya lokasi di naskah, halaman pedoman, status, dan tindakan. Lihat [contoh laporan fiktif](examples/contoh-audit.md).
-
-## Pasang skill
-
-Salin `SKILL.md` bersama seluruh `references/`. Pilih target sesuai agent:
+## Quick start
 
 ```sh
 git clone git@github.com:azrahudaya/skill-pi-informatika-gunadarma.git
@@ -81,34 +59,41 @@ cp SKILL.md "$DEST/"
 cp -R references/. "$DEST/references/"
 ```
 
-Untuk Cursor, Windsurf, atau GitHub Copilot, salin `SKILL.md` dan `references/` ke folder proyek (misal `.pi-skill/`), lalu arahkan rules/instructions agen ke `.pi-skill/SKILL.md`. Untuk agent lain tanpa mekanisme skill, lampirkan `SKILL.md` dan referensi yang relevan sebagai konteks tugas. Semua isi berupa Markdown dan skrip Python standar, tanpa API khusus vendor.
+For Cursor, Windsurf, or GitHub Copilot, copy `SKILL.md` and `references/` into `.pi-skill/` in your project and point the rules file to `.pi-skill/SKILL.md`. For any other agent, attach `SKILL.md` plus the relevant reference files as task context. Start a new session after installing.
 
-Mulai sesi baru agar agent mengenali skill. PDF pedoman resmi universitas tidak disertakan di dalam repository ini. Berikan file PDF resmi secara mandiri jika memerlukan audit kutipan dan tata letak yang presisi.
+## Quick prompts
 
-## Contoh permintaan
+- **audit:** "Audit this PI manuscript against the 2025 guideline and empirical profile. Return a matrix of rule, status, evidence location, guideline page, and action. Mark untestable items."
+- **outline:** "Build a PI outline for [topic] using the 2025 guideline and corpus defaults. Separate WAJIB rules from POLA defaults. Do not invent data or references."
+- **UML:** "Generate Use Case and Activity diagrams for [system] with actors [actors]. Follow uml-and-diagram-conventions.md, include PlantUML or Mermaid source, captions, and in-text references."
+- **defense:** "Check my PI defense readiness from the attached files. Separate guideline requirements from administrative steps that need official confirmation. Do not send anything."
 
-- **audit format:** "Pakai skill pedoman-pi-informatika-gunadarma-2025 untuk audit format dan isi naskah PI ini. Ini DOCX, PDF hasil render, dan PDF pedoman 2025. Buat matriks aturan, status, bukti lokasi naskah, halaman pedoman, dan tindakan. Tandai yang belum bisa diuji."
-- **kerangka PI:** "Bantu buat kerangka PI Informatika untuk topik [topik] berdasarkan pedoman 2025 dan profil empiris korpus. Pisahkan aturan wajib dari contoh, dan jangan buat hasil penelitian atau sumber pustaka fiktif."
-- **sidang:** "Cek kesiapan sidang PI saya berdasarkan berkas yang saya berikan. Bedakan syarat pedoman 2025 dari prosedur administrasi yang harus dicek ulang ke kanal resmi. Jangan mengirim berkas."
-- **UML:** "Buat Use Case Diagram dan Activity Diagram untuk sistem [nama] dengan aktor [aktor]. Ikuti references/uml-and-diagram-conventions.md, tampilkan sumber PlantUML/Mermaid, caption, dan rujukan teksnya."
-- **Penelitian terdahulu:** "Buat tabel perbandingan seperti contoh PI Nicky, tetapi verifikasi tiap metode dan hasil dari artikel asli. Bedakan dataset, protokol evaluasi, temuan, dan gap penelitian saya. Tandai artikel yang teks lengkapnya belum dibaca."
-- **Grafik dan kode:** "Pilih visual hanya untuk hasil yang memang perlu diperjelas. Gunakan angka asli, hitam putih yang terbaca saat dicetak, caption dan daftar gambar yang tepat. Masukkan seluruh kode penelitian yang dipakai ke lampiran, lalu cocokkan PDF dan DOCX dengan berkas sumber serta hasil eksekusi."
+## What's inside
 
-Saat membuat draf naskah lengkap, pakai [panduan menulis](references/writing-style-patterns.md) dan [panduan inden dan placeholder](references/draf-dokumen.md): paragraf isi menjorok 1,25 cm sebagai pilihan format draf, sedangkan data yang belum diketahui memakai `(.....................)` dengan stabilo kuning. Angka inden itu bukan ketentuan eksplisit pedoman. Untuk tabel literatur pakai [panduan penelitian terdahulu](references/penelitian-terdahulu.md). Untuk UML dan diagram pakai [konvensi UML](references/uml-and-diagram-conventions.md). Untuk grafik, diagram dan listing program pakai [panduan visual dan lampiran kode](references/visual-dan-lampiran-kode.md). Semua panduan membedakan kewajiban pedoman dari pilihan penyajian dan pola korpus.
+| File | Purpose |
+| --- | --- |
+| [`SKILL.md`](SKILL.md) | Core rule engine, empirical defaults, workflow, verification gates |
+| [`references/empirical-corpus-profile.md`](references/empirical-corpus-profile.md) | Sampling method and all measured corpus statistics |
+| [`references/writing-style-patterns.md`](references/writing-style-patterns.md) | Title, abstract, Bab I-IV structure, phrasing, common defects |
+| [`references/uml-and-diagram-conventions.md`](references/uml-and-diagram-conventions.md) | UML frequency, anatomy, captions, PlantUML/Mermaid templates, audit checklist |
+| [`references/agent-playbook.md`](references/agent-playbook.md) | Reading map, authority order, agent contract, ready prompts |
+| [`references/visual-dan-lampiran-kode.md`](references/visual-dan-lampiran-kode.md) | Captions, tables, charts, code appendix rules |
+| [`references/pedoman-visual-dan-evaluasi.md`](references/pedoman-visual-dan-evaluasi.md) | Visual standards and evaluation metrics |
+| [`references/penelitian-terdahulu.md`](references/penelitian-terdahulu.md) | Prior-research comparison and gap synthesis |
 
-Hasil audit memakai status `sesuai`, `tidak sesuai`, `belum dapat diuji`, atau `pedoman ambigu`. [Alur audit](references/alur-audit.md) menjelaskan arti status dan bukti yang diperlukan. [Daftar konflik pedoman](references/ketidakselarasan.md) mencegah contoh lampiran dibaca sebagai aturan baru. Contoh keluaran bukan sertifikat kelulusan PI.
+Additional references cover audit flow, full draft generation, the 2025 guideline conflicts, page coverage, appendices, administration, and defense revision.
 
-## Pemeriksaan paket
+## Check the package
 
 ```sh
 python3 scripts/validate.py
 python3 -m unittest discover -s tests -v
 ```
 
-Pemeriksaan ini menguji kelengkapan paket dan kontrak dokumentasi, bukan menjamin agent mengaudit naskah secara benar. [Skenario uji perilaku agent](tests/skenario-agent.md) tersedia untuk pengujian manual. Audit nyata tetap memerlukan naskah, sumber, render visual, dan pemeriksaan manusia.
+The package checks validate structure and documentation contracts, not the quality of an agent's audit. See [`tests/skenario-agent.md`](tests/skenario-agent.md) for manual behavior test scenarios.
 
-## Hak penggunaan
+## License and reuse
 
-Azra Hudaya belum menetapkan lisensi penggunaan ulang untuk teks skill ini (`license: Proprietary`). Ketersediaan repo secara publik dan petunjuk pemasangan bukan pernyataan izin untuk memakai ulang, memodifikasi, atau mendistribusikan teks skill. Hubungi pemilik untuk meminta izin atau menanyakan ketentuannya. PDF pedoman universitas tidak disertakan dan tidak dilisensikan ulang di sini. Periksa prosedur pengumpulan terbaru di kanal resmi prodi sebelum menyerahkan data atau berkas.
+No reuse license has been granted yet (`license: Proprietary`). Public availability and installation instructions are not permission to reuse, modify, or redistribute the skill text. Contact the owner for permission. The official university guideline PDF is not included and not relicensed here. Check official program channels for current submission procedures.
 
-Dibuat oleh [Azra Hudaya](https://github.com/azrahudaya).
+<p align="center">Built by <a href="https://github.com/azrahudaya">Azra Hudaya</a></p>
