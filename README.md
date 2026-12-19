@@ -2,10 +2,13 @@
   <img src="assets/logo-gunadarma.png" alt="Universitas Gunadarma" width="360">
   <h1>Gunadarma PI Skill</h1>
   <p><strong>Write, audit, and generate UML for Gunadarma Informatics Penulisan Ilmiah (PI).</strong><br>
-  Official 2025 guideline plus an empirical profile of 1,077 recent PI works from GDLib.</p>
+  Based on the 2025 guideline and an empirical profile of 1,077 recent PI works from GDLib.</p>
 </div>
 
+> **Disclaimer:** This is an unofficial student project, built by a student for other students. It is not affiliated with, endorsed by, or sponsored by Universitas Gunadarma. Always verify final submission rules with your supervisor and study program.
+
 <div align="center">
+  <img alt="Unofficial student project" src="https://img.shields.io/badge/Unofficial-student%20project-57606A?style=flat-square">
   <img alt="CI" src="https://github.com/azrahudaya/skill-pi-informatika-gunadarma/actions/workflows/validate.yml/badge.svg">
   <img alt="Version 1.1.0" src="https://img.shields.io/badge/Version-1.1.0-6B7280?style=flat-square">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white">
@@ -87,6 +90,16 @@ For Cursor, Windsurf, or GitHub Copilot, copy `SKILL.md` and `references/` into 
 Additional references cover audit flow, full draft generation, the 2025 guideline conflicts, page coverage, appendices, administration, and defense revision.
 
 Project files: [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md), [CITATION.cff](CITATION.cff), [LICENSE](LICENSE).
+
+## Support
+
+If this skill saves you time, give the repository a star.
+
+<p align="center">
+  <a href="https://github.com/azrahudaya/skill-pi-informatika-gunadarma">
+    <img src="assets/give-star-banner.png" alt="Found this useful? Give it a star." width="760">
+  </a>
+</p>
 
 ## Check the package
 

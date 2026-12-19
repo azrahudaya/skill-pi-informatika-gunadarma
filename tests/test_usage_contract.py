@@ -72,6 +72,7 @@ class UsageContractTest(unittest.TestCase):
             ".github/ISSUE_TEMPLATE/bug_report.yml",
             ".github/ISSUE_TEMPLATE/feature_request.yml",
             "assets/logo-gunadarma.png",
+            "assets/give-star-banner.png",
         ):
             with self.subTest(relative=relative):
                 self.assertTrue((ROOT / relative).is_file())
@@ -84,6 +85,8 @@ class UsageContractTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("No reuse license has been granted", readme)
         self.assertIn("not included", readme)
+        self.assertIn("unofficial student project", readme.lower())
+        self.assertIn("not affiliated with, endorsed by, or sponsored by Universitas Gunadarma", readme)
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         self.assertIn("license: Proprietary", skill)
 

@@ -16,6 +16,8 @@ Acuan utama: Buku Pedoman Penulisan Ilmiah 2025, Program Studi Informatika, Faku
 
 Versi 1.1 menambahkan profil empiris dari 1.077 PI Informatika terindeks 2025-2026 GDLib: 148 karya inti diunduh, 64 teks penuh Bab I-IV dianalisis, dan 567 caption diagram UML dari 56 karya serta 72 halaman diagram diperiksa visual. Angka korpus dipakai sebagai default menulis, bukan pengganti pedoman. Rincian ada di `references/empirical-corpus-profile.md`, `references/writing-style-patterns.md`, `references/uml-and-diagram-conventions.md`, dan `references/agent-playbook.md`.
 
+Status proyek: skill ini tidak resmi, dibuat oleh mahasiswa untuk membantu mahasiswa lain, dan tidak berafiliasi dengan, tidak disponsori oleh, serta tidak mewakili Universitas Gunadarma. Pedoman resmi dan instruksi pembimbing atau prodi tetap acuan utama; verifikasi aturan pengumpulan terbaru sebelum menyerahkan naskah.
+
 ## Kapan dipakai
 
 - Memilih topik, membuat atau mengaudit PI Informatika Gunadarma berdasarkan pedoman 2025.

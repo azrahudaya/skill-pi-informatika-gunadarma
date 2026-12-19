@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use or reference this skill, please cite it as below."
 type: software
 title: "Gunadarma PI Skill: AI Agent Skill for Penulisan Ilmiah Informatika Gunadarma"
-abstract: "AI agent skill for writing, structuring, auditing, and generating UML for Gunadarma University Informatics Penulisan Ilmiah, grounded in the 2025 guideline and an empirical profile of 1,077 recent GDLib works."
+abstract: "Unofficial student-built AI agent skill for writing, structuring, auditing, and generating UML for Gunadarma University Informatics Penulisan Ilmiah, grounded in the 2025 guideline and an empirical profile of 1,077 recent GDLib works."
 authors:
   - family-names: Hudaya
     given-names: Azra

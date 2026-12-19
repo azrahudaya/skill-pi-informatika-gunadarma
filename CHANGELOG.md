@@ -2,6 +2,18 @@
 
 All notable changes to this repository are documented here.
 
+## [Unreleased]
+
+### Added
+
+- Prominent disclaimer: unofficial student project, not affiliated with or endorsed by Universitas Gunadarma.
+- Give a star banner in `assets/give-star-banner.png`.
+
+### Changed
+
+- README tagline now says "Based on the 2025 guideline" instead of implying official status.
+- LICENSE, CITATION.cff, and SKILL.md now state the unofficial student status.
+
 ## [1.1.0] - 2026-12-19
 
 ### Added
