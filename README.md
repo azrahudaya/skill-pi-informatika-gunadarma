@@ -86,7 +86,7 @@ For Cursor, Windsurf, or GitHub Copilot, copy `SKILL.md` and `references/` into 
 
 Additional references cover audit flow, full draft generation, the 2025 guideline conflicts, page coverage, appendices, administration, and defense revision.
 
-Project files: [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CITATION.cff](CITATION.cff), [LICENSE](LICENSE).
+Project files: [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md), [CITATION.cff](CITATION.cff), [LICENSE](LICENSE).
 
 ## Check the package
 
